@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "type": "url",
+      "url": "https://news.baidu.com",
+      "name": "百度新闻",
+      "enabled": true
+    },
+    {
+      "type": "url",
+      "url": "https://github.com/trending",
+      "name": "GitHub趋势",
+      "enabled": true
+    },
+    {
+      "type": "url",
+      "url": "https://weibo.com",
+      "name": "微博",
+      "enabled": true
+    },
+    {
+      "type": "url", 
+      "url": "https://www.zhihu.com",
+      "name": "知乎",
+      "enabled": true
+    }
+  ],
+  "check_interval": 3600,
+  "max_items": 20,
+  "db_file": "simple_data.db",
+  "auto_export": false,
+  "notify_on_error": false
+}
